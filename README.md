@@ -5,7 +5,6 @@ This repo contains the research draft, experimental figures and core results for
 - This study resolves academic controversies about heterogeneous knowledge recombination and patent disruption, taking **USPTO authorized utility patent data (1980-)** as the research object.
 - Define patent's *knowledge base* and *external supplementary knowledge*, construct a **technological field potential energy index** to measure inter-field knowledge correlation based on knowledge flow intensity and direction.
 - Adopt **D-index** to quantify patent disruption, verify the nonlinear and asymmetric characteristics between knowledge potential energy and patent disruption via OLS regression models.
-- Experimental visualization figures are stored in `IMG/technology_evolution/`.
 
 ## Main Findings
 1. Knowledge potential energy and patent disruption present a **significant inverted U-shaped relationship** with a critical value of 0.208.
